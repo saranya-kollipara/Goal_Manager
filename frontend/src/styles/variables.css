@@ -1,0 +1,124 @@
+/* ==========================================================================
+   GoalCentric Design System — Academic Editorial Tokens
+   Palette: Warm Ivory #F5F1E8 | Deep Forest Green #263F35 |
+            Muted Olive #8A9874 | Soft Terracotta #B86F52 | Charcoal #30312D
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-ivory: #F5F1E8;
+  --color-forest: #263F35;
+  --color-forest-hover: #1D3129;
+  --color-forest-soft: #E6ECE8;
+  --color-olive: #8A9874;
+  --color-olive-soft: #EEF1E8;
+  --color-terracotta: #B86F52;
+  --color-terracotta-hover: #A25D42;
+  --color-terracotta-soft: #F5E9E3;
+  --color-charcoal: #30312D;
+
+  /* Paper & Surface Hierarchy */
+  --bg-canvas: #F5F1E8;
+  --bg-surface: #FAF7F0;
+  --bg-elevated: #FCFBF7;
+  --bg-subtle: #EDE7D9;
+  --bg-inset: #E6DFCE;
+
+  /* Ink & Typography Colors */
+  --text-primary: #30312D;
+  --text-secondary: #565851;
+  --text-muted: #75766E;
+  --text-inverse: #F5F1E8;
+
+  /* Hairlines & Dividers */
+  --border-hairline: #D8D0BE;
+  --border-strong: #BEB49E;
+  --border-focus: #263F35;
+
+  /* Semantic States */
+  --status-success: #263F35;
+  --status-success-bg: #E5ECE7;
+  --status-warning: #9B6B2E;
+  --status-warning-bg: #F5ECD9;
+  --status-danger: #A14A38;
+  --status-danger-bg: #F7E6E2;
+  --status-info: #4C6358;
+  --status-info-bg: #E9EFEA;
+
+  /* Typography */
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 3rem;
+
+  /* Spacing System (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Restrained Radii */
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+
+  /* Restrained Shadows */
+  --shadow-subtle: 0 1px 2px rgba(48, 49, 45, 0.05);
+  --shadow-surface: 0 4px 16px rgba(48, 49, 45, 0.06);
+  --shadow-modal: 0 16px 40px rgba(38, 63, 53, 0.14);
+
+  /* Layout Dimensions */
+  --sidebar-width: 256px;
+  --header-height: 64px;
+  --content-max-width: 1260px;
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-header: 30;
+  --z-drawer: 40;
+  --z-modal: 50;
+  --z-toast: 60;
+
+  /* Transitions */
+  --transition-fast: 140ms ease;
+  --transition-base: 220ms ease;
+}
+
+/* Optional Evening Study surface mode */
+[data-theme='evening'] {
+  --bg-canvas: #222521;
+  --bg-surface: #292D28;
+  --bg-elevated: #30342E;
+  --bg-subtle: #353A33;
+  --bg-inset: #1C1F1B;
+  --text-primary: #F2EDE2;
+  --text-secondary: #C8C3B5;
+  --text-muted: #9B978B;
+  --border-hairline: #3F453C;
+  --border-strong: #555D51;
+  --color-forest-soft: #2B3B33;
+  --color-olive-soft: #31382C;
+  --color-terracotta-soft: #3D2B24;
+  --status-success-bg: #26392F;
+  --status-warning-bg: #3C3221;
+  --status-danger-bg: #402620;
+  --status-info-bg: #2A3832;
+}
